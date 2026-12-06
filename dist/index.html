@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A 股交易计划、实盘复核与市场盘感训练">
+<title>🔥A股复盘 · A 股交易日志</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="layout.css">
+<script src="data.js" defer></script>
+<script src="quotes.js" defer></script>
+<script src="news.js" defer></script>
+<script src="review-stats.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a href="#today" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l5-6 4 3 7-8M15 6h5v5"/></svg></span><span>🔥A股复盘<small>A 股交易日志</small></span></a>
+    <nav id="nav" aria-label="主要导航"></nav>
+    <div class="sidebar-foot"><span class="save-dot"></span><span>本机保存</span><button class="link" data-act="backup">备份与恢复</button></div>
+  </aside>
+  <main>
+    <header class="topbar"><span id="crumb"></span><div class="date-tools"><button class="icon-button" data-act="prior" aria-label="上一个记录日">‹</button><input aria-label="交易日" type="date" id="day"><button class="icon-button" data-act="next" aria-label="下一个记录日">›</button></div></header>
+    <div id="main" class="content"></div>
+  </main>
+</div>
+<dialog id="dialog"><div id="modal"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

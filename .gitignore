@@ -1,0 +1,12 @@
+.DS_Store
+build/
+*.app
+*.dmg
+*.zip
+.module-cache/
+记录.json
+附件/
+*.xlsx
+.env
+windows/bin/
+windows/obj/
